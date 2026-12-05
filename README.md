@@ -314,6 +314,9 @@ current-environment passed runs and safety limits:
   `unknown`, and a profile cannot qualify as `interactive-safe`.
 - Optional: a client such as opencode that talks to `http://127.0.0.1:18080/v1`
 
+The locked HTTP client uses the updated rustls certificate verifier and WebPKI
+root bundle. Benchmark traffic to the local llama server uses loopback HTTP.
+
 ### License
 
 MIT. See [LICENSE-MIT](LICENSE-MIT).
